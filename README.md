@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg" />
-  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Jeff. Code meets motion. Embedded systems, control, and manufacturing." />
+  <source media="(max-width: 600px)" srcset="./assets/header-lab-mobile.svg" />
+  <img src="./assets/header-lab.svg" width="100%" alt="Hi, I'm Jeff. Code meets motion. Embedded systems, control, and manufacturing." />
 </picture>
 
 I work where **software meets the physical world** — connecting commands, sensors, and motion through embedded systems.
@@ -9,8 +9,8 @@ I work where **software meets the physical world** — connecting commands, sens
 
 <a href="https://github.com/Jeffaaay/SD700">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/sd700-mobile.svg" />
-    <img src="./assets/sd700.svg" width="100%" alt="Explore SD700: force control, from firmware to feedback. C firmware, Modbus / RS485, and diagnostics. In development." />
+    <source media="(max-width: 600px)" srcset="./assets/sd700-lab-mobile.svg" />
+    <img src="./assets/sd700-lab.svg" width="100%" alt="Explore SD700: force control, from firmware to feedback. C firmware, Modbus / RS485, and diagnostics. In development." />
   </picture>
 </a>
 
@@ -28,8 +28,8 @@ I work where **software meets the physical world** — connecting commands, sens
 <br />
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/process-mobile.svg" />
-  <img src="./assets/process.svg" width="100%" alt="Design: find the constraints. Build: make it move. Measure: read the evidence. Refine: close the loop." />
+  <source media="(max-width: 600px)" srcset="./assets/process-lab-mobile.svg" />
+  <img src="./assets/process-lab.svg" width="100%" alt="Design: find the constraints. Build: make it move. Measure: read the evidence. Refine: close the loop." />
 </picture>
 
 <!-- Original self-contained SVG artwork. Animations respect prefers-reduced-motion. -->
