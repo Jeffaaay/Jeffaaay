@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="608" viewBox="0 0 1100 608" role="img" aria-labelledby="title desc">
+<title id="title">Jeff — AMR and OpenArm robotics.</title><desc id="desc">Code meets real robots. Original stylized illustrations of an autonomous mobile robot and a single OpenArm-inspired seven-joint arm. AMR embedded control and OpenArm build planning. Decorative motion, not operating data or a CAD model.</desc>
+<defs>
+ <style>
+.sans{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,Menlo,monospace}
+.ram{animation:press 6s cubic-bezier(.45,0,.25,1) infinite}
+.packet{stroke-dasharray:7 174;animation:signal 5s linear infinite}
+.trace{stroke-dasharray:760;stroke-dashoffset:0;animation:draw 7s ease-in-out infinite}
+.cursor{animation:blink 2s steps(1) infinite}
+@keyframes press{0%,18%,86%,100%{transform:translateY(0)}42%,62%{transform:translateY(22px)}}
+@keyframes signal{to{stroke-dashoffset:-362}}
+@keyframes draw{0%,10%{stroke-dashoffset:760}65%,100%{stroke-dashoffset:0}}
+@keyframes blink{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.ram,.packet,.trace,.cursor{animation:none}}
+
+.scan{transform-origin:190px 232px;animation:scan 5s ease-out infinite}
+.route{stroke-dasharray:10 8;animation:route 7s linear infinite}
+.forearm{transform-origin:155px 160px;animation:reach 8s ease-in-out infinite}
+.joint-light{animation:joint 5s ease-in-out infinite}
+@keyframes scan{0%{transform:scale(.75);opacity:.1}40%{opacity:.6}100%{transform:scale(1.1);opacity:.05}}
+@keyframes route{to{stroke-dashoffset:-144}}
+@keyframes reach{0%,15%,85%,100%{transform:rotate(0)}40%,60%{transform:rotate(-9deg)}}
+@keyframes joint{50%{opacity:.5}}
+@media(prefers-reduced-motion:reduce){.scan,.route,.forearm,.joint-light{animation:none}}
+</style>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#94b6ce" opacity=".17"/></pattern>
+ <pattern id="graph" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a1c4d1" stroke-opacity=".09"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#195864" stop-opacity=".5"/><stop offset="1" stop-color="#080f1c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x2="1" y2="0"><stop stop-color="#1b3247"/><stop offset=".5" stop-color="#2b4d60"/><stop offset="1" stop-color="#152b3b"/></linearGradient>
+ <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#62f3df" stop-opacity=".22"/><stop offset="1" stop-color="#62f3df" stop-opacity="0"/></linearGradient>
+ <clipPath id="edge"><rect x=".5" y=".5" width="1099" height="607" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#edge)"><rect width="1100" height="608" fill="#080f1c"/><rect width="1100" height="608" fill="url(#dots)"/><ellipse cx="770.0" cy="364.8" rx="420" ry="390" fill="url(#halo)"/><path d="M32 63H1068" stroke="#243347"/><path d="M32 27V43H48M1052 27H1068V43" fill="none" stroke="#62f3df" stroke-width="2"/><text x="58" y="41" class="mono" font-size="14" font-weight="500" fill="#f2f7fc" letter-spacing="1.3">JEFFAAAY / HI, I&#x27;M JEFF.</text><text x="1067" y="41" class="mono" font-size="12" font-weight="400" fill="#a0afc2" text-anchor="end" letter-spacing="1.4">EMBEDDED × ROBOTICS</text><text x="32" y="144" class="sans" font-size="66" font-weight="700" fill="#f2f7fc" letter-spacing="-2.7">Code meets</text><text x="394" y="144" class="sans" font-size="66" font-weight="700" fill="#62f3df" letter-spacing="-2.7">real robots.</text><text x="36" y="183" class="sans" font-size="21" font-weight="400" fill="#a0afc2" >Embedded control. Mobile robots. Manipulation.</text><rect x="28" y="216" width="510" height="330" rx="16" fill="#0c1827" stroke="#293e52"/><text x="52" y="247" class="mono" font-size="12" font-weight="500" fill="#ffbd6b" >01</text><text x="89" y="250" class="sans" font-size="23" font-weight="600" fill="#f2f7fc" >AMR</text><text x="52" y="526" class="mono" font-size="11" font-weight="400" fill="#a0afc2" letter-spacing="1.1">EMBEDDED CONTROL / MOBILE ROBOTICS</text><g transform="translate(105 255) scale(.89)">
+<g stroke-linejoin="round">
+ <ellipse cx="190" cy="232" rx="178" ry="41" fill="#09141e" stroke="#274151"/>
+ <ellipse cx="190" cy="232" rx="183" ry="45" fill="none" stroke="#ffbd6b" stroke-opacity=".5" class="scan"/>
+ <path d="M-12 245L95 285L311 243L401 267" fill="none" stroke="#ffbd6b" stroke-opacity=".55" stroke-width="2" class="route"/>
+ <path d="M40 163L169 103L355 163L227 229Z" fill="#142734" stroke="#668293"/>
+ <ellipse cx="99" cy="205" rx="20" ry="27" fill="#070d15" stroke="#314553" stroke-width="3"/>
+ <ellipse cx="99" cy="205" rx="9" ry="15" fill="#253b4b" stroke="#657d8c"/>
+ <ellipse cx="295" cy="207" rx="20" ry="27" fill="#070d15" stroke="#314553" stroke-width="3"/>
+ <ellipse cx="295" cy="207" rx="9" ry="15" fill="#253b4b" stroke="#657d8c"/>
+ <path d="M39 146L226 205V238L39 179Z" fill="#172a38" stroke="#718a9c"/>
+ <path d="M226 205L355 145V179L226 238Z" fill="#0f1d2b" stroke="#718a9c"/>
+ <path d="M39 145L165 85L355 145L226 205Z" fill="#324b5b" stroke="#a0b5bf" stroke-width="1.5"/>
+ <path d="M43 142L226 198V215L43 159Z" fill="#d2a15d"/>
+ <path d="M226 198L351 140V158L226 215Z" fill="#9f713d"/>
+ <path d="M43 142L167 84L351 140L226 198Z" fill="#e5b676" stroke="#f7d29b"/>
+ <path d="M59 128L168 78L331 127L223 179Z" fill="#253c4b" stroke="#a6b8c2"/>
+ <path d="M59 128V139L223 191V179Z" fill="#536572" stroke="#a6b8c2"/>
+ <path d="M223 179L331 127V138L223 191Z" fill="#304653" stroke="#8299a9"/>
+ <g fill="#182b37" stroke="#92a7b4">
+  <path d="M119 115V105H170V115"/>
+  <ellipse cx="144.5" cy="115" rx="25.5" ry="12"/>
+  <ellipse cx="144.5" cy="104" rx="25.5" ry="12" fill="#627988"/>
+  <path d="M216 144V134H267V144"/>
+  <ellipse cx="241.5" cy="144" rx="25.5" ry="12"/>
+  <ellipse cx="241.5" cy="133" rx="25.5" ry="12" fill="#627988"/>
+ </g>
+ <path d="M126 104H163M241 123V142" stroke="#e5edf2" stroke-opacity=".7"/>
+ <path d="M196 91V78H225V91" fill="#071019" stroke="#859ca9"/>
+ <ellipse cx="210.5" cy="91" rx="14.5" ry="7" fill="#142c39" stroke="#62f3df"/>
+ <ellipse cx="210.5" cy="78" rx="14.5" ry="7" fill="#243b4c" stroke="#b6c8cf"/>
+ <path d="M264 200L286 190M315 176L336 166" stroke="#62f3df" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="301" cy="184" r="6" fill="#101b29" stroke="#839fac"/>
+ <circle cx="301" cy="184" r="2" fill="#62f3df"/>
+ <path d="M50 175L216 227M234 228L347 174" stroke="#748998" stroke-width="2"/>
+ <path d="M211 64L239 35H292" fill="none" stroke="#52677c"/>
+ <text x="295" y="39" class="mono" font-size="11" font-weight="500" fill="#ffbd6b" letter-spacing="1.5">SENSE</text>
+ <path d="M71 219L48 248H4" fill="none" stroke="#52677c"/>
+ <text x="2" y="265" class="mono" font-size="11" font-weight="500" fill="#ffbd6b" letter-spacing="1.5">MOVE</text>
+</g></g><rect x="562" y="216" width="510" height="330" rx="16" fill="#0c1827" stroke="#293e52"/><text x="586" y="247" class="mono" font-size="12" font-weight="500" fill="#62f3df" >02</text><text x="623" y="250" class="sans" font-size="23" font-weight="600" fill="#f2f7fc" >OpenArm</text><text x="586" y="526" class="mono" font-size="11" font-weight="400" fill="#a0afc2" letter-spacing="1.1">MANIPULATION / BUILD PLANNING</text><g transform="translate(637 250) scale(.86)">
+<g stroke-linejoin="round">
+ <ellipse cx="221" cy="281" rx="127" ry="29" fill="#09141e" stroke="#274151"/>
+ <path d="M126 276L199 249L304 278L232 305Z" fill="#455768" stroke="#a7bac7"/>
+ <path d="M126 276V283L232 312V305Z" fill="#213345" stroke="#71889b"/>
+ <path d="M232 305L304 278V285L232 312Z" fill="#122636" stroke="#71889b"/>
+ <path d="M221 277V37L241 29V271Z" fill="#142335" stroke="#8192a6"/>
+ <path d="M221 37L208 32L228 24L241 29Z" fill="#3e5264" stroke="#8192a6"/>
+ <path d="M208 32V273L221 277V37Z" fill="#293e50" stroke="#8192a6"/>
+ <path d="M213 44V263M230 44V264" stroke="#567085"/>
+ <path d="M193 63H227V93H191" fill="#162b3d" stroke="#b7c9d4" stroke-width="2"/>
+ <path d="M186 80L169 113L158 156" fill="none" stroke="#7b8d9d" stroke-width="33" stroke-linecap="round"/>
+ <path d="M186 80L169 113L158 156" fill="none" stroke="#263a4e" stroke-width="28" stroke-linecap="round"/>
+ <path d="M175 96L164 128" fill="none" stroke="#a5c1cc" stroke-width="2"/>
+ <path d="M181 101L197 107M174 119L190 124" stroke="#a8b6c6" stroke-width="3"/>
+ <circle cx="194" cy="73" r="24" fill="#2b3b4c" stroke="#738495"/><circle cx="187" cy="77" r="24" fill="#111d2b" stroke="#b6c6d1" stroke-width="2"/><circle cx="187" cy="77" r="19" fill="#223449" stroke="#586b7e"/><circle cx="187" cy="77" r="3" fill="#62f3df" class="joint-light"/>
+ <circle cx="180" cy="104" r="12" fill="#2b3b4c" stroke="#738495"/><circle cx="173" cy="108" r="12" fill="#111d2b" stroke="#b6c6d1" stroke-width="2"/><circle cx="173" cy="108" r="7" fill="#223449" stroke="#586b7e"/><circle cx="173" cy="108" r="3" fill="#62f3df" class="joint-light"/>
+ <circle cx="162" cy="156" r="22" fill="#2b3b4c" stroke="#738495"/><circle cx="155" cy="160" r="22" fill="#111d2b" stroke="#b6c6d1" stroke-width="2"/><circle cx="155" cy="160" r="17" fill="#223449" stroke="#586b7e"/><circle cx="155" cy="160" r="3" fill="#62f3df" class="joint-light"/>
+ <g class="forearm">
+  <path d="M156 160L213 183L253 186" fill="none" stroke="#91a3b4" stroke-width="30" stroke-linecap="round"/>
+  <path d="M156 160L213 183L253 186" fill="none" stroke="#24394b" stroke-width="25" stroke-linecap="round"/>
+  <path d="M176 161L205 173" stroke="#a8c9d1" stroke-width="2"/>
+  <circle cx="212" cy="177" r="13" fill="#2b3b4c" stroke="#738495"/><circle cx="205" cy="181" r="13" fill="#111d2b" stroke="#b6c6d1" stroke-width="2"/><circle cx="205" cy="181" r="8" fill="#223449" stroke="#586b7e"/><circle cx="205" cy="181" r="3" fill="#62f3df" class="joint-light"/>
+  <circle cx="251" cy="182" r="17" fill="#2b3b4c" stroke="#738495"/><circle cx="244" cy="186" r="17" fill="#111d2b" stroke="#b6c6d1" stroke-width="2"/><circle cx="244" cy="186" r="12" fill="#223449" stroke="#586b7e"/><circle cx="244" cy="186" r="3" fill="#62f3df" class="joint-light"/>
+  <path d="M258 187H275L283 199" fill="none" stroke="#a3b3c5" stroke-width="15"/>
+  <circle cx="281" cy="190" r="11" fill="#2b3b4c" stroke="#738495"/><circle cx="274" cy="194" r="11" fill="#111d2b" stroke="#b6c6d1" stroke-width="2"/><circle cx="274" cy="194" r="6" fill="#223449" stroke="#586b7e"/><circle cx="274" cy="194" r="3" fill="#62f3df" class="joint-light"/>
+  <path d="M278 200L289 216" stroke="#536e82" stroke-width="17"/>
+  <circle cx="294" cy="207" r="12" fill="#2b3b4c" stroke="#738495"/><circle cx="287" cy="211" r="12" fill="#111d2b" stroke="#b6c6d1" stroke-width="2"/><circle cx="287" cy="211" r="7" fill="#223449" stroke="#586b7e"/><circle cx="287" cy="211" r="3" fill="#62f3df" class="joint-light"/>
+  <path d="M277 223L276 240L283 249M299 216L310 231L306 243" fill="none" stroke="#bdcbd5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M282 248L286 246M306 242L302 242" stroke="#62f3df" stroke-width="5"/>
+ </g>
+ <path d="M134 155C110 192 138 236 188 249" fill="none" stroke="#62f3df" stroke-opacity=".3" stroke-dasharray="4 7"/>
+ <path d="M166 62L136 39H61" fill="none" stroke="#52677c"/>
+ <text x="60" y="30" class="mono" font-size="11" font-weight="500" fill="#62f3df" letter-spacing="1.2">7-DOF / OPENARM</text>
+ <path d="M330 225H365V256H350" fill="none" stroke="#536e82"/>
+ <text x="369" y="245" class="mono" font-size="10" font-weight="500" fill="#62f3df" letter-spacing="1.5">ACT</text>
+</g></g><text x="36" y="585" class="mono" font-size="12" font-weight="400" fill="#a0afc2" letter-spacing="1.6">SENSE → PLAN → ACT → VERIFY</text><text x="1064" y="585" class="mono" font-size="11" font-weight="400" fill="#a0afc2" text-anchor="end" letter-spacing="1.2">FROM FIRMWARE TO PHYSICAL INTELLIGENCE</text></g>
+<rect x=".5" y=".5" width="1099" height="607" rx="22" fill="none" stroke="#213044"/>
+</svg>

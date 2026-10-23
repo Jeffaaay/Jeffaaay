@@ -1,30 +1,24 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/header-lab-mobile.svg" />
-  <img src="./assets/header-lab.svg" width="100%" alt="Hi, I'm Jeff. Code meets motion. Embedded systems, control, and manufacturing." />
+  <source media="(max-width: 600px)" srcset="./assets/robotics-hero-mobile.svg" />
+  <img src="./assets/robotics-hero.svg" width="100%" alt="Hi, I'm Jeff. Code meets real robots. AMR embedded control and OpenArm manipulation. Illustrated mobile robot and articulated arm." />
 </picture>
 
-I work where **software meets the physical world** — connecting commands, sensors, and motion through embedded systems.
+I build the embedded systems that connect **robot commands to real-world motion**. My work spans mobile robots, motor communication, hardware integration, and a growing exploration of robot manipulation.
 
-### On the workbench
+### On my robotics workbench
 
-<a href="https://github.com/Jeffaaay/SD700">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/sd700-lab-mobile.svg" />
-    <img src="./assets/sd700-lab.svg" width="100%" alt="Explore SD700: force control, from firmware to feedback. C firmware, Modbus / RS485, and diagnostics. In development." />
-  </picture>
-</a>
+**AMR · Mobile robotics**  
+Embedded control, motor-drive communication, and hardware integration — from STM32 firmware to the Jetson / ROS 2 interface.  
+**[Explore the AMR project ↗](https://jeffaaay.github.io/#works/amr)**
 
-**[SD700](https://github.com/Jeffaaay/SD700)** is my embedded force-control project, bringing firmware, communication, and verification into one workbench.
+**OpenArm · Manipulation**  
+Planning a single-arm setup for teleoperation, grasping, and manipulation experiments, using the [OpenArm platform by Enactic](https://github.com/enactic/openarm). Currently in build planning.  
+**[OpenArm platform & documentation ↗](https://docs.openarm.dev/)**
 
-- **Control the motion** — C firmware, control logic, and motor interfaces.
-- **Connect the system** — Modbus, RS485, and sensor feedback.
-- **Understand the behavior** — Python / PowerShell tools, diagnostic logs, and test records.
+**SD700 · Embedded force control**  
+C firmware, Modbus / RS485, diagnostic tools, and test records.  
+**[Code ↗](https://github.com/Jeffaaay/SD700)** &nbsp; · &nbsp; **[Project status ↗](https://github.com/Jeffaaay/SD700#readme)**
 
-**[Explore the code ↗](https://github.com/Jeffaaay/SD700)** &nbsp; · &nbsp; **[Read the documentation ↗](https://github.com/Jeffaaay/SD700/tree/main/Docs)**
-
-<sub>Actively developing. Software checks and physical validation are tracked separately — see the <a href="https://github.com/Jeffaaay/SD700#readme">current project status</a>. Illustrations are conceptual, not live telemetry or test results.</sub>
-
-<br />
 <br />
 
 <picture>
@@ -32,4 +26,6 @@ I work where **software meets the physical world** — connecting commands, sens
   <img src="./assets/process-lab.svg" width="100%" alt="Design: find the constraints. Build: make it move. Measure: read the evidence. Refine: close the loop." />
 </picture>
 
-<!-- Original self-contained SVG artwork. Animations respect prefers-reduced-motion. -->
+<sub>Original conceptual illustrations. Animation is decorative; project links describe the actual work and validation status.</sub>
+
+<!-- Self-contained SVGs with reduced-motion support. OpenArm is Enactic's platform; this profile describes my integration and research interests. -->
