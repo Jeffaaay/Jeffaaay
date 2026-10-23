@@ -1,17 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="254" viewBox="0 0 480 254" role="img" aria-labelledby="title desc">
-  <title id="title">SD700 — Force control</title>
-  <desc id="desc">From firmware to feedback: embedded control, diagnostics, and test tools. View the SD700 repository.</desc>
-  <style>.sans{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,monospace}</style>
-  <rect x="1" y="1" width="478" height="252" rx="16" fill="#f2f4eb" stroke="#d7dfcf"/>
-  <text x="26" y="32" class="mono" font-size="10" letter-spacing="1.6" fill="#536c53">01 / FEATURED REPOSITORY</text>
-  <rect x="380" y="17" width="74" height="24" rx="12" fill="#e1e9da"/>
-  <circle cx="393" cy="29" r="3" fill="#416b42"/>
-  <text x="403" y="33" class="mono" font-size="10" fill="#416b42">PUBLIC</text>
-  <text x="23" y="97" class="sans" font-size="55" font-weight="700" letter-spacing="-2" fill="#18392c">SD700</text>
-  <text x="26" y="133" class="sans" font-size="21" letter-spacing="-.4" fill="#31533b">Force control, from firmware to feedback.</text>
-  <text x="26" y="163" class="sans" font-size="15" fill="#61705b">Embedded control · Diagnostics · Test tools</text>
-  <rect x="26" y="192" width="167" height="36" rx="6" fill="#234c35"/>
-  <text x="41" y="216" class="sans" font-size="14" font-weight="600" fill="#f5f5eb">View repository</text>
-  <path d="M168 212L178 202M168 202H178V212" stroke="#c4ed9f" stroke-width="1.5" fill="none"/>
-  <text x="217" y="215" class="mono" font-size="11" fill="#526d4b">C / MODBUS / PYTHON</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="650" viewBox="0 0 600 650" role="img" aria-labelledby="title desc">
+<title id="title">SD700 — Force control, from firmware to feedback.</title><desc id="desc">Featured repository: embedded C firmware, Modbus and RS485 communication, diagnostics, and verification tools. In development. The signal trace is illustrative, not measured test data. Open the repository.</desc>
+<defs>
+ <style>
+.sans{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,Menlo,monospace}
+.ram{animation:press 6s cubic-bezier(.45,0,.25,1) infinite}
+.packet{stroke-dasharray:7 174;animation:signal 5s linear infinite}
+.trace{stroke-dasharray:760;stroke-dashoffset:0;animation:draw 7s ease-in-out infinite}
+.cursor{animation:blink 2s steps(1) infinite}
+@keyframes press{0%,18%,86%,100%{transform:translateY(0)}42%,62%{transform:translateY(22px)}}
+@keyframes signal{to{stroke-dashoffset:-362}}
+@keyframes draw{0%,10%{stroke-dashoffset:760}65%,100%{stroke-dashoffset:0}}
+@keyframes blink{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.ram,.packet,.trace,.cursor{animation:none}}
+</style>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#94b6ce" opacity=".17"/></pattern>
+ <pattern id="graph" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a1c4d1" stroke-opacity=".09"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#195864" stop-opacity=".5"/><stop offset="1" stop-color="#080f1c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x2="1" y2="0"><stop stop-color="#1b3247"/><stop offset=".5" stop-color="#2b4d60"/><stop offset="1" stop-color="#152b3b"/></linearGradient>
+ <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#62f3df" stop-opacity=".22"/><stop offset="1" stop-color="#62f3df" stop-opacity="0"/></linearGradient>
+ <clipPath id="edge"><rect x=".5" y=".5" width="599" height="649" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#edge)"><rect width="600" height="650" fill="#edf3f8"/><path d="M0 0H600" stroke="#62f3df" stroke-width="7"/><text x="38" y="46" class="mono" font-size="13" font-weight="500" fill="#4b627b" letter-spacing="2">01 / SELECTED PROJECT</text><text x="35" y="137" class="sans" font-size="82" font-weight="750" fill="#122238" letter-spacing="-4">SD700</text><text x="39" y="177" class="sans" font-size="23" font-weight="500" fill="#122238" >Force control. From firmware to feedback.</text><text x="39" y="213" class="sans" font-size="16" font-weight="400" fill="#536b81" >C firmware · Modbus / RS485 · Diagnostics</text><rect x="39" y="251" width="190" height="45" rx="8" fill="#122238"/><text x="57" y="280" class="sans" font-size="16" font-weight="600" fill="#f2f7fc" >Explore the code</text><path d="M201 278L212 267M202 267H212V277" stroke="#62f3df" stroke-width="2" fill="none"/><circle cx="257" cy="274" r="4" fill="#a15b19"/><text x="270" y="279" class="mono" font-size="11" font-weight="500" fill="#735325" letter-spacing="1">IN DEVELOPMENT</text><g transform="translate(39 330) scale(1.338)">
+<rect width="390" height="246" rx="15" fill="#080f1c"/>
+<rect x="20" y="52" width="350" height="148" fill="url(#graph)"/>
+<text x="22" y="30" class="mono" font-size="11" font-weight="400" fill="#afc0d1" letter-spacing="1.3">SIGNAL / CONCEPT TRACE</text>
+<circle cx="365" cy="26" r="3" fill="#62f3df"/>
+<path d="M22 117H368" stroke="#ffbd6b" stroke-opacity=".7" stroke-dasharray="5 7"/>
+<path d="M22 57V200H368" stroke="#375064" fill="none"/>
+<path d="M23 173H48C62 173 61 170 69 134S86 47 102 77S115 146 137 126S154 97 177 110S199 127 222 119S244 115 269 117H360" stroke="#62f3df" stroke-opacity=".15" stroke-width="8" fill="none"/>
+<path d="M23 173H48C62 173 61 170 69 134S86 47 102 77S115 146 137 126S154 97 177 110S199 127 222 119S244 115 269 117H360" stroke="#62f3df" stroke-width="2.5" stroke-linecap="round" fill="none" class="trace"/>
+<text x="22" y="226" class="mono" font-size="10" font-weight="400" fill="#a0afc2" letter-spacing="1.1">COMMAND</text>
+<text x="176" y="226" class="mono" font-size="14" font-weight="400" fill="#62f3df" >→</text>
+<text x="370" y="226" class="mono" font-size="10" font-weight="400" fill="#a0afc2" text-anchor="end" letter-spacing="1.1">FEEDBACK</text>
+</g></g>
+<rect x=".5" y=".5" width="599" height="649" rx="22" fill="none" stroke="#d8e3ed"/>
 </svg>

@@ -1,60 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
-  <title id="title">Jeff — Code meets motion.</title>
-  <desc id="desc">An animated mechanical press illustration beside a personal introduction. Embedded systems, control, and manufacturing. The illustration is decorative.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102a2b"/><stop offset="1" stop-color="#091717"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b3e9d2" stroke-opacity=".045"/></pattern>
-    <linearGradient id="fade"><stop stop-color="#9becbc" stop-opacity="0"/><stop offset="1" stop-color="#9becbc"/></linearGradient>
-    <clipPath id="round"><rect width="960" height="360" rx="18"/></clipPath>
-    <clipPath id="ramTravel"><rect x="688" y="149" width="80" height="102"/></clipPath>
-    <style>
-      .sans{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,monospace}
-      .ram{animation:press 6s ease-in-out infinite}.signal{stroke-dasharray:8 100;animation:flow 4s linear infinite}
-      .cursor{animation:blink 1.2s steps(1) infinite}.ring{transform-origin:728px 169px;animation:turn 24s linear infinite}
-      @keyframes press{0%,18%,90%,100%{transform:translateY(0)}40%,66%{transform:translateY(24px)}}
-      @keyframes flow{to{stroke-dashoffset:-216}}@keyframes blink{50%{opacity:0}}
-      @keyframes turn{to{transform:rotate(360deg)}}
-      @media(prefers-reduced-motion:reduce){.ram,.signal,.cursor,.ring{animation:none}}
-    </style>
-  </defs>
-  <g clip-path="url(#round)">
-    <rect width="960" height="360" fill="url(#bg)"/>
-    <rect width="960" height="360" fill="url(#grid)"/>
-    <path d="M48 75H912" stroke="#a2dac1" stroke-opacity=".18"/>
-    <circle cx="52" cy="43" r="4" fill="#b9f18a"/>
-    <text x="68" y="48" class="mono" font-size="12" letter-spacing="2.2" fill="#d2e0d6">JEFFAAAY / ENGINEERING NOTEBOOK</text>
-    <text x="911" y="48" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8aa49b">HARDWARE + SOFTWARE</text>
-    <text x="47" y="156" class="sans" font-size="62" font-weight="650" letter-spacing="-2.5" fill="#f3f1e7">Hi, I'm Jeff.</text>
-    <text x="48" y="205" class="sans" font-size="33" font-weight="400" letter-spacing="-.8" fill="#b9f18a">Code meets motion.</text>
-    <text x="49" y="252" class="sans" font-size="15" fill="#b6c7bc">Embedded systems · Control · Manufacturing</text>
-    <text x="49" y="314" class="mono" font-size="12" letter-spacing="1.2" fill="#7e9f90">&gt; DESIGN. BUILD. MEASURE. REFINE.</text>
-    <rect x="318" y="302" width="7" height="13" fill="#b9f18a" class="cursor"/>
-    <!-- Original mechanical sketch; it is not a model of a specific machine. -->
-    <circle cx="728" cy="169" r="104" fill="none" stroke="#b9f18a" stroke-opacity=".08"/>
-    <circle cx="728" cy="169" r="121" fill="none" stroke="#b9f18a" stroke-opacity=".13" stroke-dasharray="3 10" class="ring"/>
-    <path d="M728 85V278M610 169H845" stroke="#d7f5ce" stroke-opacity=".09" stroke-dasharray="4 7"/>
-    <g stroke-linejoin="round">
-      <path d="M651 284V112H803V284" fill="none" stroke="#577b6c" stroke-width="12"/>
-      <path d="M651 277V112H803V277" fill="none" stroke="#c5d6bc" stroke-width="2"/>
-      <rect x="694" y="105" width="66" height="44" rx="7" fill="#203e32" stroke="#a0ba97" stroke-width="2"/>
-      <path d="M700 119H754M700 135H754" stroke="#72956c" stroke-width="2"/>
-      <g clip-path="url(#ramTravel)"><g class="ram">
-        <path d="M727 125V205" stroke="#b9f18a" stroke-width="8"/>
-        <path d="M727 126V202" stroke="#e5ffc9" stroke-width="2"/>
-        <rect x="693" y="201" width="68" height="13" rx="3" fill="#b9f18a"/>
-        <path d="M704 219H750" stroke="#b9f18a" stroke-opacity=".3" stroke-width="2"/>
-      </g></g>
-      <path d="M706 269V252H749V269" fill="#3c5843" stroke="#b3cca2" stroke-width="2"/>
-      <rect x="633" y="274" width="190" height="13" rx="4" fill="#314e40" stroke="#95b686" stroke-width="2"/>
-      <path d="M651 293V298M803 293V298" stroke="#709263" stroke-width="7"/>
-      <path d="M766 127H858V214H815" fill="none" stroke="#668e70" stroke-width="1.5"/>
-      <path d="M766 127H858V214H815" fill="none" stroke="#c4ff94" stroke-width="2.5" class="signal"/>
-      <rect x="846" y="162" width="24" height="28" rx="4" fill="#13322b" stroke="#88b393"/>
-      <path d="M852 180L856 170L860 179L864 171" stroke="#b9f18a" fill="none"/>
-      <circle cx="651" cy="112" r="4" fill="#c5d6bc"/>
-      <circle cx="803" cy="112" r="4" fill="#c5d6bc"/>
-    </g>
-    <path d="M613 314H877" stroke="#a3c994" stroke-opacity=".2"/>
-    <text x="615" y="332" class="mono" font-size="10" letter-spacing="1.8" fill="#7e9f90">CONCEPT / MOTION STUDY</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="title desc">
+<title id="title">Jeff — Code meets motion.</title><desc id="desc">Embedded systems, control, and manufacturing. An original animated mechanical press illustration connects software to physical motion. Decorative concept, not a model of a specific machine.</desc>
+<defs>
+ <style>
+.sans{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,Menlo,monospace}
+.ram{animation:press 6s cubic-bezier(.45,0,.25,1) infinite}
+.packet{stroke-dasharray:7 174;animation:signal 5s linear infinite}
+.trace{stroke-dasharray:760;stroke-dashoffset:0;animation:draw 7s ease-in-out infinite}
+.cursor{animation:blink 2s steps(1) infinite}
+@keyframes press{0%,18%,86%,100%{transform:translateY(0)}42%,62%{transform:translateY(22px)}}
+@keyframes signal{to{stroke-dashoffset:-362}}
+@keyframes draw{0%,10%{stroke-dashoffset:760}65%,100%{stroke-dashoffset:0}}
+@keyframes blink{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.ram,.packet,.trace,.cursor{animation:none}}
+</style>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#94b6ce" opacity=".17"/></pattern>
+ <pattern id="graph" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a1c4d1" stroke-opacity=".09"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#195864" stop-opacity=".5"/><stop offset="1" stop-color="#080f1c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x2="1" y2="0"><stop stop-color="#1b3247"/><stop offset=".5" stop-color="#2b4d60"/><stop offset="1" stop-color="#152b3b"/></linearGradient>
+ <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#62f3df" stop-opacity=".22"/><stop offset="1" stop-color="#62f3df" stop-opacity="0"/></linearGradient>
+ <clipPath id="edge"><rect x=".5" y=".5" width="1099" height="479" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#edge)"><rect width="1100" height="480" fill="#080f1c"/><rect width="1100" height="480" fill="url(#dots)"/><ellipse cx="900" cy="210" rx="360" ry="330" fill="url(#halo)"/><path d="M36 62H1064" stroke="#243347"/><path d="M36 27V44H53M1047 27H1064V44" fill="none" stroke="#62f3df" stroke-width="2"/><text x="65" y="40" class="mono" font-size="13" font-weight="500" fill="#f2f7fc" letter-spacing="1.7">JEFFAAAY / ENGINEERING</text><text x="1064" y="40" class="mono" font-size="12" font-weight="400" fill="#a0afc2" text-anchor="end" letter-spacing="1.2">SOFTWARE × PHYSICAL WORLD</text><text x="44" y="111" class="mono" font-size="16" font-weight="500" fill="#62f3df" letter-spacing="2.8">HI, I&#x27;M JEFF.</text><text x="40" y="204" class="sans" font-size="78" font-weight="700" fill="#f2f7fc" letter-spacing="-3.5">Code meets</text><text x="40" y="286" class="sans" font-size="88" font-weight="700" fill="#62f3df" letter-spacing="-4">motion.</text><text x="44" y="331" class="sans" font-size="19" font-weight="400" fill="#becbda" >I build the software behind the movement.</text><rect x="44" y="356" width="132" height="32" rx="16" fill="#101f30" stroke="#293a4e"/><text x="110.0" y="377" class="mono" font-size="12" font-weight="500" fill="#c7d6e3" text-anchor="middle">EMBEDDED</text><rect x="186" y="356" width="128" height="32" rx="16" fill="#101f30" stroke="#293a4e"/><text x="250.0" y="377" class="mono" font-size="12" font-weight="500" fill="#c7d6e3" text-anchor="middle">CONTROL</text><rect x="324" y="356" width="172" height="32" rx="16" fill="#101f30" stroke="#293a4e"/><text x="410.0" y="377" class="mono" font-size="12" font-weight="500" fill="#c7d6e3" text-anchor="middle">MANUFACTURING</text><g transform="translate(650 76)">
+<ellipse cx="193" cy="304" rx="165" ry="40" fill="#07101a" stroke="#28505d"/>
+<ellipse cx="193" cy="304" rx="185" ry="50" fill="none" stroke="#233c4d" stroke-dasharray="3 9"/>
+<path d="M0 304H385M193 245V362" stroke="#62f3df" stroke-opacity=".14"/>
+<circle cx="192" cy="159" r="139" fill="none" stroke="#62f3df" stroke-opacity=".11"/>
+<path d="M48 159H334M192 15V300" stroke="#62f3df" stroke-opacity=".09" stroke-dasharray="4 7"/>
+<path d="M82 91L112 71H310V270L280 290" fill="none" stroke="#304d61" stroke-width="11" stroke-linejoin="round"/>
+<path d="M82 91L112 71H310" fill="none" stroke="#92bcc9" stroke-width="1.5"/>
+<path d="M112 71V270M82 290L112 270H310" fill="none" stroke="#325264" stroke-width="2"/>
+<path d="M82 285V91H280V285" fill="none" stroke="url(#metal)" stroke-width="18" stroke-linejoin="round"/>
+<path d="M82 281V91H280V281" fill="none" stroke="#90b9c7" stroke-width="2" stroke-linejoin="round"/>
+<path d="M89 114V269M273 114V269" stroke="#62f3df" stroke-opacity=".4"/>
+<path d="M155 70L173 57H232L214 70Z" fill="#386272" stroke="#97bdc9"/>
+<path d="M214 70L232 57V117L214 130Z" fill="#17394b" stroke="#5f859b"/>
+<rect x="155" y="70" width="59" height="60" rx="4" fill="url(#metal)" stroke="#9dc6d1" stroke-width="1.5"/>
+<path d="M165 82H204M165 89H204M165 96H204" stroke="#547e8e" stroke-width="2"/>
+<rect x="166" y="109" width="12" height="4" rx="2" fill="#62f3df"/>
+<path d="M178 131V162" stroke="#4d7581" stroke-width="16"/>
+<g class="ram">
+ <path d="M184 131V214" stroke="#35616f" stroke-width="11"/>
+ <path d="M184 132V213" stroke="#62f3df" stroke-width="4"/>
+ <path d="M145 210L160 200H237L222 210Z" fill="#c2fff4" stroke="#62f3df"/>
+ <rect x="145" y="210" width="77" height="12" rx="2" fill="#62f3df"/>
+ <path d="M222 210L237 200V212L222 222Z" fill="#2da696"/>
+ <path d="M146 224H221L231 259H136Z" fill="url(#beam)"/>
+</g>
+<path d="M161 270V255L174 246H217V261L204 270Z" fill="#32475a" stroke="#819aad"/>
+<path d="M161 255H204V270M204 255L217 246" fill="none" stroke="#afc9d5"/>
+<path d="M57 286L87 267H333L303 286Z" fill="#274858" stroke="#82b7c6"/>
+<path d="M57 286H303V300H57Z" fill="url(#metal)" stroke="#82b7c6"/>
+<path d="M303 286L333 267V281L303 300Z" fill="#183242" stroke="#5c8597"/>
+<path d="M68 304V312M288 304V312" stroke="#627f90" stroke-width="9"/>
+<path d="M238 98H344V217H310" fill="none" stroke="#365c6d" stroke-width="2"/>
+<path d="M238 98H344V217H310" fill="none" stroke="#62f3df" stroke-width="3" class="packet"/>
+<rect x="330" y="149" width="28" height="39" rx="5" fill="#122838" stroke="#6db6bf"/>
+<path d="M336 172L340 162L345 175L351 160" fill="none" stroke="#62f3df" stroke-width="1.5"/>
+<circle cx="82" cy="91" r="4" fill="#f2f7fc"/><circle cx="280" cy="91" r="4" fill="#f2f7fc"/>
+<path d="M40 91H22V285H40M18 91H26M18 285H26" fill="none" stroke="#58768a"/>
+<path d="M299 55L324 33H367" fill="none" stroke="#58768a"/>
+<text x="367" y="24" class="mono" font-size="10" font-weight="400" fill="#a0afc2" text-anchor="end" letter-spacing="1.5">ACTUATE</text>
+<text x="194" y="348" class="mono" font-size="11" font-weight="400" fill="#a0afc2" text-anchor="middle" letter-spacing="1.3">CONCEPT / MOTION STUDY</text>
+</g><path d="M36 434H1064" stroke="#243347"/><text x="43" y="461" class="mono" font-size="12" font-weight="400" fill="#a0afc2" letter-spacing="1.4">DESIGN → BUILD → MEASURE → REFINE</text><circle cx="905" cy="456" r="3" fill="#ffbd6b"/><text x="919" y="461" class="mono" font-size="11" font-weight="400" fill="#ffbd6b" letter-spacing="1.3">ALWAYS ITERATING</text></g>
+<rect x=".5" y=".5" width="1099" height="479" rx="22" fill="none" stroke="#213044"/>
 </svg>

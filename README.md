@@ -1,37 +1,35 @@
-<a href="https://github.com/Jeffaaay/SD700">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg" />
-    <img src="./assets/header.svg" width="100%" alt="Jeff — Code meets motion. Embedded systems, control, and manufacturing. Animated mechanical illustration." />
-  </picture>
-</a>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg" />
+  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Jeff. Code meets motion. Embedded systems, control, and manufacturing." />
+</picture>
 
-I work on the software that connects commands, sensors, and physical motion.
+I work where **software meets the physical world** — connecting commands, sensors, and motion through embedded systems.
 
-### Featured project
+### On the workbench
 
 <a href="https://github.com/Jeffaaay/SD700">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/sd700-mobile.svg" />
-    <img src="./assets/sd700.svg" width="100%" alt="SD700 — Force control, from firmware to feedback. C firmware, Modbus communication, diagnostics, and test tools. Open the repository." />
+    <img src="./assets/sd700.svg" width="100%" alt="Explore SD700: force control, from firmware to feedback. C firmware, Modbus / RS485, and diagnostics. In development." />
   </picture>
 </a>
 
-**[SD700](https://github.com/Jeffaaay/SD700)** brings together embedded force-control firmware, communication interfaces, diagnostic tools, and test documentation.
+**[SD700](https://github.com/Jeffaaay/SD700)** is my embedded force-control project, bringing firmware, communication, and verification into one workbench.
 
-- **Firmware** — C control logic and motor interfaces.
-- **Communication** — Modbus, RS485, and sensor feedback.
-- **Verification** — Python / PowerShell tools, logs, and test records.
+- **Control the motion** — C firmware, control logic, and motor interfaces.
+- **Connect the system** — Modbus, RS485, and sensor feedback.
+- **Understand the behavior** — Python / PowerShell tools, diagnostic logs, and test records.
 
-The project is under active development. Software checks and physical validation are tracked separately; see the [current README](https://github.com/Jeffaaay/SD700#readme) for the latest status.
+**[Explore the code ↗](https://github.com/Jeffaaay/SD700)** &nbsp; · &nbsp; **[Read the documentation ↗](https://github.com/Jeffaaay/SD700/tree/main/Docs)**
 
-**[Explore the code ↗](https://github.com/Jeffaaay/SD700)** &nbsp; · &nbsp; **[Project documentation ↗](https://github.com/Jeffaaay/SD700/tree/main/Docs)**
+<sub>Actively developing. Software checks and physical validation are tracked separately — see the <a href="https://github.com/Jeffaaay/SD700#readme">current project status</a>. Illustrations are conceptual, not live telemetry or test results.</sub>
 
 <br />
+<br />
 
-<img src="./assets/process.svg" width="100%" alt="Design, build, measure, refine — a repeating engineering process." />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/process-mobile.svg" />
+  <img src="./assets/process.svg" width="100%" alt="Design: find the constraints. Build: make it move. Measure: read the evidence. Refine: close the loop." />
+</picture>
 
-<!-- Original SVG artwork. Motion and layout references explored during design:
-https://github.com/DenverCoder1/DenverCoder1
-https://github.com/Platane/Platane
-Animations are decorative, not live telemetry or test results.
--->
+<!-- Original self-contained SVG artwork. Animations respect prefers-reduced-motion. -->
