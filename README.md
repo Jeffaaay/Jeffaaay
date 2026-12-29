@@ -1,24 +1,28 @@
-<img src="./assets/robotics-research-2026.png" width="100%" alt="Three research directions: Cadenza Humanoid, AMR Agentic Lab, and planned Intrinsic / cable insertion exploration. Conceptual robot illustrations." />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/robotics-mobile.png">
+  <img src="./assets/robotics.png" width="100%" alt="Jeff — Robotics and Embedded Systems. Project 89 piano simulation, MuJoCo peg alignment and a synthetic mobile robot command trace.">
+</picture>
 
-I build and study robot systems, from **embedded control** to **embodied manipulation**.
-My two main research tracks are **Humanoid** and **AMR**, with future papers built
-around the code, experiments and evidence in these repositories.
+## Hi, I'm Jeff
 
-### Research
+I'm a **robotics engineer and independent researcher**. I write embedded firmware and study how robots respond when timing, alignment or sensor readings change.
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| **[Cadenza Humanoid](https://github.com/Jeffaaay/cadenza-humanoid)** | Humanoid manipulation, imitation learning and failure analysis, built on OpenArm. | Core paper-oriented research track; hardware integration and experimental validation in progress. |
-| **[AMR Agentic Lab](https://github.com/Jeffaaay/amr-agentic-lab)** | Fault recovery and physics-grounded agentic commissioning with independent evaluation. | Core paper-oriented research track; shared source baseline and offline checks are available. |
-| **Intrinsic / Cable Insertion** | Planned exploration of robotic cable and connector insertion. | In planning; a dedicated repository and blog post will follow. |
+### Selected projects
 
-### How I work
+**[Project 89](https://github.com/Jeffaaay/project-89) · Bimanual piano robotics**<br>
+When one hand plays late, should the robot move its wrist or send the command earlier? In simulation, two different calibration presses passed **156 of 160** chord trials, compared with **135** when the robot repeated the same press. [Experiment](https://github.com/Jeffaaay/project-89/tree/main/experiments/two-probe-calibration) · [Failure cases](https://github.com/Jeffaaay/project-89/blob/main/experiments/two-probe-calibration/LESSONS.md)
 
-Research questions → reproducible baselines → controlled experiments → measured
-results → papers and technical writing.
+**[Peg Entry Simulation](https://github.com/Jeffaaay/peg-entry-simulation) · Contact and sensing**<br>
+A peg can look centered and still hit the rim. I tested how sensing delay and support stiffness affect alignment across **9,000 simulated descents** in MuJoCo. [Working paper](https://github.com/Jeffaaay/peg-entry-simulation/blob/main/output/pdf/entry-study.pdf) · [Methods and data](https://github.com/Jeffaaay/peg-entry-simulation/blob/main/METHODS.md)
 
-I keep implementation progress, simulation results and physical measurements
-distinct. Experiments retain the versions, assumptions and failures needed to
-understand and reproduce the result.
+**[AMR Agentic Lab](https://github.com/Jeffaaay/amr-agentic-lab) · Mobile robot recovery**<br>
+I use synthetic command traces to test how mobile robot software handles faults. The commissioning study defines which physical measurements are still needed. [Offline checks](https://github.com/Jeffaaay/amr-agentic-lab#offline-checks) · [Evaluation criteria](https://github.com/Jeffaaay/amr-agentic-lab/blob/main/evaluators/METRICS_PROTOCOL.md)
 
-<sub>The banner is conceptual artwork. Intrinsic / cable insertion is a planned independent exploration; no affiliation is implied.</sub>
+**[CCL BLE Test System](https://github.com/Jeffaaay/ccl-ble-test-system) · Embedded test automation**<br>
+STM32 firmware and test software for three stations covering Bluetooth tags, battery measurements and radio performance. Integration is in progress. [Verification status](https://github.com/Jeffaaay/ccl-ble-test-system/blob/main/STATUS.md)
+
+---
+
+`C/C++` · `Python` · `STM32` · `FreeRTOS` · `CANopen` · `ROS 2` · `MuJoCo` · `Isaac Lab`
+
+<sub>[About the banner](assets/SOURCES.md)</sub>
