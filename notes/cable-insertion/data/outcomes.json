@@ -1,0 +1,67 @@
+[
+  {
+    "run": 1,
+    "result": "full_insertion",
+    "score": 87.46301099714877
+  },
+  {
+    "run": 2,
+    "result": "partial_insertion",
+    "score": 50.267456345674944
+  },
+  {
+    "run": 3,
+    "result": "no_insertion",
+    "score": 37.25822763927726
+  },
+  {
+    "run": 4,
+    "result": "no_insertion",
+    "score": 37.16840946435257
+  },
+  {
+    "run": 5,
+    "result": "full_insertion",
+    "score": 87.35166536246649
+  },
+  {
+    "run": 6,
+    "result": "full_insertion",
+    "score": 87.26027105347461
+  },
+  {
+    "run": 7,
+    "result": "partial_insertion",
+    "score": 50.35242282700366
+  },
+  {
+    "run": 8,
+    "result": "partial_insertion",
+    "score": 50.29623087651063
+  },
+  {
+    "run": 9,
+    "result": "partial_insertion",
+    "score": 50.33840881962112
+  },
+  {
+    "run": 10,
+    "result": "full_insertion",
+    "score": 87.20410191620715
+  },
+  {
+    "run": 11,
+    "result": "partial_insertion",
+    "score": 50.232502621288766
+  },
+  {
+    "run": 12,
+    "result": "full_insertion",
+    "score": 87.17654857638307
+  },
+  {
+    "run": 13,
+    "result": "full_insertion",
+    "score": 87.42358495595626
+  }
+]

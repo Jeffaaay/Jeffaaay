@@ -7,6 +7,15 @@
 
 I'm a **robotics engineer and independent researcher**. I write embedded firmware and study how robots respond when timing, alignment or sensor readings change.
 
+### [Would you stop this robot?](https://github.com/Jeffaaay/Jeffaaay/blob/main/notes/cable-insertion/README.md)
+
+In two Gazebo tests, the controller lowered the gripper’s target by **5 cm over 25 seconds of simulated time**. Both times, the gripper’s height changed by less than **0.02 mm**. Only one plug went in.
+
+[![A robot holds a cable over a network card in Gazebo. The close-up on the right shows the plug sliding into the port.](./notes/cable-insertion/media/insertion.gif)](https://github.com/Jeffaaay/Jeffaaay/blob/main/notes/cable-insertion/README.md)
+
+**[Read the story →](https://github.com/Jeffaaay/Jeffaaay/blob/main/notes/cable-insertion/README.md)** · [Download clip (34 s)](https://raw.githubusercontent.com/Jeffaaay/Jeffaaay/main/notes/cable-insertion/media/gazebo-run-01.mp4)<br>
+<sub>Intrinsic AI for Industry Challenge · Gazebo · ROS 2</sub>
+
 ### Selected projects
 
 **[Project 89](https://github.com/Jeffaaay/project-89) · Bimanual piano robotics**<br>
@@ -23,6 +32,6 @@ STM32 firmware and test software for three stations covering Bluetooth tags, bat
 
 ---
 
-`C/C++` · `Python` · `STM32` · `FreeRTOS` · `CANopen` · `ROS 2` · `MuJoCo` · `Isaac Lab`
+`C/C++` · `Python` · `STM32` · `FreeRTOS` · `CANopen` · `ROS 2` · `Gazebo` · `MuJoCo` · `Isaac Lab`
 
 <sub>[About the banner](assets/SOURCES.md)</sub>
